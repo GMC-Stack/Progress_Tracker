@@ -1,4 +1,4 @@
-# ⚖️ Progress Tracker 2.0
+# ⚖️ Progress Tracker 3.0
 
 A free, Excel-based personal productivity and well-being tracker.  
 Monitor your energy, manage your goals, track your time, and develop your skills — all in one place.
@@ -21,36 +21,52 @@ The tracker applies the same logic organizations use for KPIs and performance da
 
 | Sheet | Description |
 |---|---|
-| 📋 Instructions | Full glossary of all metrics and activities |
-| 👤 Profile & Purpose | Ikigai-inspired purpose reflection + goal tracker with progress bars |
-| 📊 Assertiveness Quiz | Monthly self-assessment across 10 behavioral dimensions |
-| ⚠️ Risk Assessment | Risk log with auto-calculated ratings using a 5×5 matrix |
-| ⏱️ Progress Calculator | Weekly time tracker across 7 activity categories |
-| 🔋 Well-Being Dashboard | Personal battery level across 5 dimensions — fully automated |
-| 📈 Weekly Progress | Main data entry sheet — rate 15 indicators weekly |
-| 📉 Statistics | Automated yearly analytics — no manual calculations needed |
+| 📋 Start here | One-page guide: routine, sheets, activity codes and daily check boxes |
+| 👤 (NAME) Sheet | Ikigai-inspired purpose reflection and goal tracker with progress bars |
+| 📊 (NAME) Sheet (2) | Monthly assertiveness self-assessment and Skills Reflection check-list |
+| ⚠️ Risk assesment | Risk log with 5×5 matrix, Impact × Feasibility prioritization matrix, 2-4 week work plan |
+| ⏱️ Progress calculator | Weekly time tracker across 6 activity categories and a weekly habit log |
+| 🔋 Well-Being | Personal battery level across 5 dimensions |
+| 📈 Weekly Progress | Weekly history, filled in by the save buttons |
+| 📉 Statistics | Last-8-weeks KPIs, trend, averages by activity and well-being profile |
+
+---
+
+## ⚙️ Automation (`.xlsm` edition)
+
+| Button / macro | What it does |
+|---|---|
+| **Save week** (Progress calculator, Well-Being) | Copies the current ratings into the matching week of Weekly Progress |
+| **Reset week** (Progress calculator, Well-Being) | Empties the grid or the check boxes (Well-Being also moves the dates forward 7 days) |
+| **Close week** (Weekly Progress) | Saves both sheets, resets them and moves to the next week in one click |
+| **Close year & reset** (Weekly Progress) | Archives Weekly Progress and Statistics to a new `.xlsx`, then restarts from week 1 |
+
+Week numbers follow the ISO 8601 standard, based on the first date in the Well-Being sheet.
 
 ---
 
 ## 🔋 Well-Being Dimensions
 
-The tracker monitors 5 dimensions, each with 3 indicators:
+The tracker monitors 5 dimensions, each with 2 daily check boxes:
 
-- ⚡ **Physical** — Sleep quality, Energy level, Nutrition
-- 🧠 **Mental** — Focus and concentration, Emotional calm, Intentionality
-- 🌿 **Social** — Social connection, Optimism, Motivation and curiosity
-- ✨ **Spiritual / Values** — Mindfulness practice, Values alignment, Presence and gratitude
-- 📚 **Personal Growth** — Reading, Self-reflection, Skill development
+- ⚡ **Physical** — Energy, Healthy diet
+- 🧠 **Mental** — Focus on what matters, Low mental fatigue
+- 🌿 **Social** — Connection with people who matter, Intentions and optimism
+- ✨ **Spiritual / Values** — Faith, prayer or meditation, Acting on your values
+- 📚 **Personal Growth** — Active reading or learning, Concrete growth step
 
 ---
 
 ## 🚀 How to Get Started
 
-1. **Download** `Progress_Tracker_2.0.xlsx` and open it in Microsoft Excel
-2. **Enable editing** and content when prompted
-3. **Read the Instructions sheet** — it contains the full glossary
-4. **Personalize your profile** in the (NAME) Sheet — fill in your Ikigai and goals
-5. **Start your first Weekly Progress check-in** — rate each dimension from 1 to 5
+1. **Download** `Progress_Tracker_3.0.xlsm`
+2. **Unblock it** (Windows): right-click the file → *Properties* → tick **Unblock** → *OK*
+3. **Open it** in Excel and choose **Enable content** to allow macros
+4. **Read the "Start here" sheet** and personalize your profile
+5. In **Well-Being**, check that the date in the first row is the Monday of your current week
+6. Log your hours and check boxes during the week, then press **Close week**
+
+If you cannot or do not want to enable macros, use `Progress_Tracker_3.0.xlsx`: same sheets and formulas, no buttons (copy the weekly values into Weekly Progress by hand).
 
 > ⏱️ It takes about 10 minutes per day.  
 > The value is in the trend, not in any single week.
@@ -59,8 +75,8 @@ The tracker monitors 5 dimensions, each with 3 indicators:
 
 ## 📋 Requirements
 
-- Microsoft Excel 2016 or later (recommended)
-- Basic familiarity with Excel (no macros or VBA required)
+- Microsoft 365 or Excel 2019 or later (the formulas use `IFS`; check boxes need Microsoft 365)
+- Macros require the Excel desktop app; they do not run in Excel for the web
 - Some features may not work correctly in Google Sheets or older Excel versions
 
 ---
@@ -69,8 +85,9 @@ The tracker monitors 5 dimensions, each with 3 indicators:
 
 | File | Description |
 |---|---|
-| `Progress_Tracker_2.0.xlsx` | The tracker file — current version |
-| `Life_Balance_Tracker_2.0_Guide.pdf` | Complete user guide (8 sections) |
+| `Progress_Tracker_3.0.xlsm` | The tracker with buttons and macros — current version |
+| `Progress_Tracker_3.0.xlsx` | Macro-free edition |
+| `Life_Balance_Tracker_2.0_Guide.pdf` | User guide (written for version 2.0, update pending) |
 | `README.md` | This file |
 | `CONTRIBUTING.md` | How to contribute to this project |
 | `CODE_OF_CONDUCT.md` | Community standards and values |
@@ -81,12 +98,23 @@ The tracker monitors 5 dimensions, each with 3 indicators:
 
 ## 📖 User Guide
 
-A complete guide is included in this repository (`Life_Balance_Tracker_2.0_Guide.pdf`).  
+A guide for version 2.0 is included in this repository (`Life_Balance_Tracker_2.0_Guide.pdf`).  
 It covers every sheet in detail, includes the full well-being glossary, troubleshooting guide, and best practices.
 
 ---
 
 ## 🔄 Changelog
+
+### Version 3.0 — December 2026
+- Added save, reset, weekly close and year-end close buttons (`.xlsm`), plus a macro-free `.xlsx` edition
+- Well-Being reduced from 3 to 2 daily indicators per dimension, with new wording and score thresholds
+- New Skills Reflection, Impact × Feasibility matrix (replaces the Problem Matrix), work plan and weekly habit log
+- New rating rules in the Progress calculator
+- Statistics rebuilt around last-8-weeks KPIs and three charts (replaces the previous five)
+- Week number now follows ISO 8601
+- The long glossary sheet is replaced by a short "Start here" page
+
+> Upgrading from 2.0: Well-Being scores are not comparable between the two versions, because indicators and thresholds changed.
 
 ### Version 2.0 — March 2026
 - Added Assertiveness Quiz with monthly tracking
@@ -136,4 +164,4 @@ Built by **Guido Matteo Cavicchioli**
 
 ---
 
-*Version 2.0 — March 2026*
+*Version 3.0 — December 2026*

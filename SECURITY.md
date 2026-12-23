@@ -1,24 +1,3 @@
-# Security Policy
-
-## Supported Versions
-
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
-
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
-
-## Reporting a Vulnerability
-
-Use this section to tell people how to report a vulnerability.
-
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
 # 🔐 Security Policy - Progress Tracker
 
 ## Overview
@@ -34,7 +13,7 @@ This document explains how the file is protected, what that protection means in 
 
 | Version | Supported |
 |---------|-----------|
-| 2.0     | ✅ Current — actively maintained |
+| 3.0     | ✅ Current — actively maintained |
 
 ---
 
@@ -80,9 +59,11 @@ The file you download is the file you use. Your entries, scores, and personal re
 
 ## Macro Safety
 
-The Life Balance Tracker **does not contain any macros or VBA code**.  
-It is safe to open without enabling macros.  
-If Excel prompts you to enable macros when opening this file, do not enable them — this may indicate the file has been tampered with. Download a fresh copy from this repository.
+`Progress_Tracker_3.0.xlsm` **contains VBA macros**. They copy values between sheets, clear input cells and, at year end, create an archive file in the location you choose and save the tracker. They make no network connections and run only when you start them.
+
+You can read the code before enabling it (Excel: `Alt` + `F11`). Enable macros only for a copy downloaded from this repository.
+
+`Progress_Tracker_3.0.xlsx` contains **no macros**. If Excel asks you to enable macros for that file, do not: download a fresh copy.
 
 ---
 
@@ -119,4 +100,4 @@ The Excel file has no external dependencies.
 
 ---
 
-*Last updated: March 2026*
+*Last updated: December 2026*
