@@ -21,7 +21,7 @@ The tracker applies the same logic organizations use for KPIs and performance da
 
 | Sheet | Description |
 |---|---|
-| 📋 Instructions | Full glossary of all metrics and activities |
+| 📋 Start here | One-page guide: routine, sheets, activity codes and daily check boxes |
 | 👤 (NAME) Sheet | Ikigai-inspired purpose reflection and goal tracker with progress bars |
 | 📊 (NAME) Sheet (2) | Monthly assertiveness self-assessment and Skills Reflection check-list |
 | ⚠️ Risk assesment | Risk log with 5×5 matrix, Impact × Feasibility prioritization matrix, 2-4 week work plan |
@@ -62,7 +62,7 @@ The tracker monitors 5 dimensions, each with 2 daily check boxes:
 1. **Download** `Progress_Tracker_3.0.xlsm`
 2. **Unblock it** (Windows): right-click the file → *Properties* → tick **Unblock** → *OK*
 3. **Open it** in Excel and choose **Enable content** to allow macros
-4. **Read the Instructions sheet** and personalize your profile
+4. **Read the "Start here" sheet** and personalize your profile
 5. In **Well-Being**, check that the date in the first row is the Monday of your current week
 6. Log your hours and check boxes during the week, then press **Close week**
 
@@ -112,6 +112,7 @@ It covers every sheet in detail, includes the full well-being glossary, troubles
 - New rating rules in the Progress calculator
 - Statistics rebuilt around last-8-weeks KPIs and three charts (replaces the previous five)
 - Week number now follows ISO 8601
+- The long glossary sheet is replaced by a short "Start here" page
 
 > Upgrading from 2.0: Well-Being scores are not comparable between the two versions, because indicators and thresholds changed.
 
