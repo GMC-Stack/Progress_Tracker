@@ -87,7 +87,7 @@ If you cannot or do not want to enable macros, use `Progress_Tracker_3.0.xlsx`: 
 |---|---|
 | `Progress_Tracker_3.0.xlsm` | The tracker with buttons and macros — current version |
 | `Progress_Tracker_3.0.xlsx` | Macro-free edition |
-| `Life_Balance_Tracker_2.0_Guide.pdf` | User guide (written for version 2.0, update pending) |
+| `Progress_Tracker_3.0_Guide.pdf` | User guide |
 | `README.md` | This file |
 | `CONTRIBUTING.md` | How to contribute to this project |
 | `CODE_OF_CONDUCT.md` | Community standards and values |
@@ -98,8 +98,7 @@ If you cannot or do not want to enable macros, use `Progress_Tracker_3.0.xlsx`: 
 
 ## 📖 User Guide
 
-A guide for version 2.0 is included in this repository (`Life_Balance_Tracker_2.0_Guide.pdf`).  
-It covers every sheet in detail, includes the full well-being glossary, troubleshooting guide, and best practices.
+[`Progress_Tracker_3.0_Guide.pdf`](Progress_Tracker_3.0_Guide.pdf) covers setup, every sheet, how the ratings are calculated, and troubleshooting.
 
 ---
 
@@ -113,6 +112,8 @@ It covers every sheet in detail, includes the full well-being glossary, troubles
 - Statistics rebuilt around last-8-weeks KPIs and three charts (replaces the previous five)
 - Week number now follows ISO 8601
 - The long glossary sheet is replaced by a short "Start here" page
+- Fixes: Statistics averages now include weeks 1 and 2 and use the last recorded weeks
+- New user guide for 3.0
 - Fixes: the Spiritual Balance score is now visible on Well-Being; corrected the instructions for the assertiveness quiz and the Well-Being check boxes
 
 > Upgrading from 2.0: Well-Being scores are not comparable between the two versions, because indicators and thresholds changed.
