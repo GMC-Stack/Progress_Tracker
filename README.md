@@ -138,7 +138,7 @@ Check out [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines, or:
 
 - Open an **Issue** on this repository
 - Reach out directly on [LinkedIn](https://www.linkedin.com/in/guido-matteo-cavicchioli-743089204)
-- Submit your feedback through my official form: https://shorturl.at/WoxUt
+- Submit your feedback through my official form: https://forms.cloud.microsoft/r/j56mKRK5GN
 All feedback is welcome.
 
 ---
