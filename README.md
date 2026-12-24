@@ -113,6 +113,7 @@ It covers every sheet in detail, includes the full well-being glossary, troubles
 - Statistics rebuilt around last-8-weeks KPIs and three charts (replaces the previous five)
 - Week number now follows ISO 8601
 - The long glossary sheet is replaced by a short "Start here" page
+- Fixes: the Spiritual Balance score is now visible on Well-Being; corrected the instructions for the assertiveness quiz and the Well-Being check boxes
 
 > Upgrading from 2.0: Well-Being scores are not comparable between the two versions, because indicators and thresholds changed.
 
